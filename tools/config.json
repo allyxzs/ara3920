@@ -1,0 +1,33 @@
+{
+ "n": 3920,
+ "name": "Card Limit Planner",
+ "function": "financial planner for credit card with adjustable goals, deadlines and priorities",
+ "palette": "#f472b6",
+ "layout": "rail",
+ "port": 39200,
+ "defaults": [
+  4500.0,
+  500.0,
+  450.0,
+  9.0
+ ],
+ "result": [
+  4000.0,
+  444.44,
+  4550.0,
+  11.11
+ ],
+ "inputs": [
+  "Goal amount",
+  "Already set aside",
+  "Monthly contribution",
+  "Months until the deadline"
+ ],
+ "outputs": [
+  "Still to set aside",
+  "Monthly amount needed",
+  "Projected at deadline (current pace)",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M12 60 H108\" stroke=\"#f472b6\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"60\" r=\"10\" fill=\"#f472b6\"/><circle cx=\"60\" cy=\"60\" r=\"10\" fill=\"#f472b6\" opacity=\".7\"/><circle cx=\"92\" cy=\"60\" r=\"10\" fill=\"#f472b6\" opacity=\".45\"/><path d=\"M28 50 V30 M60 70 V92 M92 50 V30\" stroke=\"#f472b6\" stroke-width=\"5\"/></svg>"
+}
