@@ -1,0 +1,10 @@
+name: ara3920
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Card Limit Planner — financial planner for credit card with adjustable goals, deadlines and priorities (ARA 3920, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3920:
+    main: src/main.cr
